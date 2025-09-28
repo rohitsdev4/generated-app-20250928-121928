@@ -2,7 +2,7 @@
 
 BizFlow is a comprehensive, visually stunning, and minimalist web application designed to be the all-in-one management toolkit for small businesses. It runs on Cloudflare's edge network, ensuring lightning-fast performance worldwide. The system integrates modules for task management (business and personal to-do lists), habit tracking, financial oversight (expense and payment tracking), operational management (labor and site tracking), client/vendor relations (parties), and real-time work progress monitoring. All data culminates in a beautiful and insightful analysis dashboard, providing a clear overview of the business's health and productivity. The user experience is designed to be intuitive, clean, and delightful, transforming complex business management into a simple and elegant process.
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/rohitsdev4/generated-app-20250928-121928)
 
 ## ✨ Key Features
 
@@ -89,7 +89,7 @@ This command will build the frontend assets, bundle the worker code, and deploy 
 
 Alternatively, you can deploy your own version of this project with a single click:
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/rohitsdev4/generated-app-20250928-121928)
 
 ## 🤝 Contributing
 
